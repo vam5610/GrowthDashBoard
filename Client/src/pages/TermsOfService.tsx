@@ -7,7 +7,7 @@ const TermsOfService: React.FC = () => {
   const [copied, setCopied] = useState(false);
 
   const handleCopy = () => {
-    navigator.clipboard.writeText('diwanshu63019@gmail.com');
+    navigator.clipboard.writeText('2200031202cseh@gmail.com');
     setCopied(true);
     setTimeout(() => setCopied(false), 1500); // Hide after 1.5 sec
   };
@@ -22,7 +22,7 @@ const TermsOfService: React.FC = () => {
         This app is currently under development and provided for testing purposes only. We reserve the right to modify or remove access at any time.
       </p>
       <p className="mb-4 flex gap-1">
-        If you have any questions, feel free to contact us. <a href='mailto:diwanshu63019@gmail.com' target='_blank' className='underline text-neutral-700 dark:text-neutral-300'>diwanshu63019@gmail.com</a>
+        If you have any questions, feel free to contact us. <a href='mailto:2200031202cseh@gmail.com' target='_blank' className='underline text-neutral-700 dark:text-neutral-300'>2200031202cseh@gmail.com</a>
         <button className='cursor-pointer relative group' onClick={handleCopy}>
           <FaRegCopy size={18} />
           <span className='group-hover:visible invisible bg-black text-white p-2 rounded-lg absolute -top-10 -right-5 text-sm'>Copy</span>

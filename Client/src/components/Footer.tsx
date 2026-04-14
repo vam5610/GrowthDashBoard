@@ -9,7 +9,7 @@ const Footer = () => {
     const [copied, setCopied] = useState(false);
 
     const handleCopy = () => {
-        navigator.clipboard.writeText('diwanshu63019@gmail.com');
+        navigator.clipboard.writeText('2200031202cseh@gmail.com');
         setCopied(true);
         setTimeout(() => setCopied(false), 3000); // Hide after 3 sec
     };
@@ -27,7 +27,7 @@ const Footer = () => {
                     <p>Have any query? Drop us at:</p>
                     <div className="mt-1 mb-5 items-center">
                         <div>
-                            <a href="mailto:diwanshu63019@gmail.com" target="_blank" className="text-sm mr-1 text-green-700 dark:text-green-500 hover:underline">diwanshu63019@gmail.com</a>
+                            <a href="mailto:2200031202cseh@gmail.com" target="_blank" className="text-sm mr-1 text-green-700 dark:text-green-500 hover:underline">2200031202cseh@gmail.com</a>
                             <button className='cursor-pointer relative group' onClick={handleCopy}>
                                 <FaRegCopy size={18} />
                                 <span className='group-hover:visible invisible bg-black text-white p-2 rounded-lg absolute -top-10 -right-5 text-sm'>Copy</span>

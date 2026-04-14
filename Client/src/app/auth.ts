@@ -3,7 +3,7 @@ import axios from 'axios'
 import { toast } from 'sonner'
 import type { AppDispatch } from './store'
 
-const backendURI = `${import.meta.env.VITE_BACKEND_API}?path=`;
+const backendURI = import.meta.env.VITE_BACKEND_API as string;
 
 interface Habit {
     title: string
